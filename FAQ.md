@@ -2,13 +2,13 @@
 Macs use their own coloured window buttons, which themes can't restyle. The pixel window buttons only appear on Windows and Linux.
 
 **Does the theme include a font?**
-No. It names fonts most computers already have: Verdana for note text, Tahoma for the interface (DejaVu Sans on Linux), and Times New Roman or a look-alike for `##` and `###` headings. Your computer uses the first one it has. You can pick your own fonts in Settings → Appearance.
+No, but you can pick your own fonts in Settings → Appearance.
 
 **I changed the accent colour and nothing happened.**
 Classic-Web uses its own navy and teal, so the accent colour setting doesn't recolour it.
 
 **The theme updated but looks the same.**
-Reload Obsidian: open the command palette (Ctrl/Cmd + P) and run "Reload app without saving".
+Refresh your themes in settings, close and re-open Obsidian.
 
 **Does it work on phones and tablets?**
 Yes. iPhone and iPad styling is built in. Android should work too but hasn't been tested.
