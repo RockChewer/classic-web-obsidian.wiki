@@ -1,0 +1,95 @@
+# Features
+
+## Notes
+
+- **Web-page notes:** each note is a white (or grey, in dark mode) page in a sunken frame, with blue underlined links.
+- **Headings:** every `# H1` is a navy title bar. `## H2` sits over an etched rule, and headings 2 to 6 are navy (teal in dark mode).
+- **Tables:** a raised outer border with sunken cells, spaced like `border=1 cellpadding=4`. Wide tables scroll sideways on phones.
+- **Code and keys:** sunken code blocks, and bevelled `<kbd>` keys.
+- **Editing view:** tags, highlights, code blocks, H2 rules and callout title bars match reading view.
+
+## Callouts
+
+Callouts are small windows with a title bar coloured by type:
+
+| Colour | Types |
+|---|---|
+| Navy | note, info, todo, abstract, example, quote and any other type |
+| Green | tip, hint, important, success, check, done |
+| Teal | question, help, faq |
+| Maroon | warning, caution, attention, danger, error, bug, failure, fail, missing |
+
+Some types get a pixel icon on the title bar: **info** (blue "i"), **question / help / faq** (blue "?"), **warning / caution / attention** (yellow triangle) and **danger / error** (red ✕).
+
+![Callouts with pixel icons](images/callout-icons.png)
+
+### Infobox callouts
+
+`> [!info]` callouts float to the right as small windows, like an infobox on a web page.
+
+```markdown
+> [!info] Quick facts
+> Text beside the note.
+```
+
+- `> [!info|normal]` keeps one in line instead
+- `> [!info|left]` floats it to the left
+- any callout can float with `|right` or `|left`, for example `> [!tip|right]`
+- floating callouts sit full width in editing view, on phones, and in narrow panes
+
+## Checkboxes
+
+Square boxes with a pixel tick, plus pixel icons for these task states:
+
+| Write | Shows |
+|---|---|
+| `- [/]` | in progress |
+| `- [-]` | cancelled |
+| `- [>]` | forwarded |
+| `- [<]` | scheduled |
+| `- [!]` | important |
+| `- [?]` | question |
+| `- [*]` | star |
+| `- [i]` | info |
+
+![Checkbox icons](images/checkboxes.png)
+
+## Window and controls
+
+- **Window buttons:** minimize, maximize and close are raised silver buttons with pixel symbols, on Windows and Linux. Macs keep their own window buttons.
+- **Buttons:** bevelled, with a teal tint on hover. Default buttons are bold, delete buttons are red, and disabled buttons are greyed out with an engraved edge.
+- **Scrollbars:** navy thumbs on a dotted track, with raised arrow buttons at each end (desktop).
+- **Toggles, radios and sliders:** square sunken toggles (navy when on), round pixel radio buttons, and bevelled slider thumbs.
+- **Progress bars:** navy blocks in a sunken track.
+- **Focus:** a dotted line inside buttons when you use the keyboard.
+
+## Windows and popups
+
+- Dialogs, notices and page previews are small windows with a navy title bar.
+- Tooltips are pale yellow (olive in dark mode).
+- **Settings:** each group in the left list is a group box with its name set into the top line, and each item is a raised button. The open page is pressed in and navy.
+
+![Settings window](images/settings.png)
+
+## File list
+
+A pixel folder before each folder and a page before each file, with a navy bar on the open note.
+
+## Bases
+
+- Tables have raised headers and `border=1` cells.
+- Group headings are silver bars, with sunken cells for group totals and a silver footer.
+- Cards are little windows with a navy title bar.
+- Rows get a light tint on hover, and toolbar buttons press in while their menu is open.
+
+![Bases table and cards](images/bases.png)
+
+## Canvas and new tab
+
+Canvas cards look like little windows, and the canvas controls and new tab buttons are bevelled.
+
+## Phone and iPad
+
+Built in, with no snippet needed. On iPhone and iPad the theme squares Obsidian's rounded controls, makes the top bar one sunken panel, scrolls wide tables sideways, and folds Properties until tapped. Desktop is unaffected by these rules.
+
+![Classic-Web on a phone](images/screenshot-mobile.png)

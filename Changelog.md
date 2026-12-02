@@ -1,0 +1,116 @@
+# Changelog
+
+Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
+
+## 1.0.5 (not released yet)
+
+Retro window controls, pixel icons and a teal hover. Requires Obsidian 1.15 or newer.
+
+**Added**
+- Window buttons: minimize, maximize and close are raised silver buttons with pixel symbols that press in when clicked (Windows and Linux)
+- Scrollbars: raised arrow buttons at each end
+- Radio buttons: round pixel radios with a sunken ring
+- Callout icons: pixel signs for Info, Question, Warning and Danger/Error
+- File list: a pixel folder before each folder and a page before each file
+- Settings: each group in the left list is a group box with its name set into the top line, and each item is a raised button (the open one pressed in and navy)
+- Progress bars: navy blocks in a sunken track
+- Disabled buttons: greyed text with an engraved edge
+- Plugins: File Explorer Note Count, Better Word Count and Dragger are styled to match
+
+**Changed**
+- Hovering any raised button tints it teal, matching the file list
+- Light mode hover is teal instead of navy-grey, matching dark mode
+
+**Fixed**
+- Settings: the close button sat on top of the scrollbar
+- Dark mode: text that plugins colour with the accent colour was hard to read with some accent colours
+
+## 1.0.4
+
+Plugin styling, more Bases styling and readability fixes, tested on Windows 11. Requires Obsidian 1.15 or newer.
+
+**Added: plugins**
+- Kanban: lanes are windows with a navy title bar, cards are raised panels
+- Calendar: sunken page, raised buttons and today in navy (Dataview's calendar matches)
+- Tasks: edit window, date pickers and result counts match the theme
+- Dataview: sunken message boxes and square inline fields
+- Omnisearch: navy selection and highlighted matches
+- Admonition: boxes match your callouts, and title icons line up
+- Linter: the preview panel has a silver header and sunken boxes
+- Style Settings: silver section bars and a square, silver color picker
+- Templater: suggestion lists match
+- Hover Editor: square corners
+
+**Added: Bases**
+- Groups: silver raised bars, with sunken cells for group totals
+- Footer: silver bar with sunken cells
+- Cards: little windows with a navy title bar
+- Rows: light navy tint on hover
+- Toolbar: buttons press in while their menu is open, and the filter count is a small sunken box
+
+**Changed**
+- Headings 4 to 6 are blue, like headings 2 and 3
+- The edit button on callout title bars is white in editing view
+- Floating callouts sit full width in editing view, where text can't flow beside them
+- Removed `:has()` from the theme
+
+**Fixed**
+- Bases: checked boxes in the Properties menu had no tick
+- Bases: icons on the highlighted menu row were black on navy in light mode
+- Bases: Sort and Filter boxes were rounded
+- Bases: hidden property names in the Properties menu were too faint
+- Dark mode: empty checkboxes nearly disappeared in notes, properties and Bases
+- Dark mode: links were too dark on hover
+- Dark mode: code operators and tags were too dark
+- Dark mode: the keyboard focus line on default buttons was hard to see
+- Delete dialog warning was too pale in light mode
+- Red Delete in the right-click menu was hard to read
+- File type labels (BASE, CANVAS) were too faint on unselected files
+- File names above Canvas cards were too faint in dark mode
+- The slash in the note's path was too faint
+- Dialogs without a title: the close button covered the first field
+- Sidebar tabs were wider than Obsidian's and could run under the window buttons on Windows
+- Kanban: the Note template dropdown in board settings was unstyled
+- Tasks: settings button poked out of the title bar, and the bottom of the window was white
+- Phone: calendars and the Tasks date pickers were cut off
+
+## 1.0.3
+
+Fixes and additions, now tested on Windows 11. Requires Obsidian 1.15 or newer.
+
+**Added**
+- Bases: raised headers and `border=1` cells
+- Canvas cards as small windows, with bevelled controls
+- Notices, tooltips, settings and new tab page restyled to match
+- Pixel icons for `[/]` `[-]` `[>]` `[<]` `[!]` `[?]` `[*]` `[i]` checkboxes
+- Maroon failure and bug callouts; callout aliases get their type's color
+- Bevelled `<kbd>` keys
+
+**Fixed**
+- Page preview title bar ran down the side instead of across the top
+- Unreadable text on selected items, unselected tabs and section previews
+- Dark mode callouts looked washed out
+- Light mode code colors were too pale
+- Keyboard focus was invisible on buttons and text fields
+- Editing view tags, highlights, code blocks and H2 rules didn't match reading view
+- Uneven property fields, and rounded tags
+- Dialog close button poked out of the title bar
+- Delete looked the same as Cancel
+- Embed open icon was nearly invisible in dark mode
+- Phone and tablet: table borders stretched past the table
+- Phone: editing view margins didn't match reading view
+- Table headers turned white on hover
+
+## 1.0.2
+
+A cleanup release. Nothing should look different.
+
+- Removed all 66 `!important` declarations (across 36 rules) and replaced them with stronger selectors. The theme now uses no `!important`.
+- Removed 3 `text-decoration` lines flagged by the review. Link underlines now use Obsidian's own link variables.
+- Tidied the comments in `theme.css` to match.
+
+If one of your CSS snippets needs to override the theme and doesn't take effect, add `!important` to that line in your snippet.
+
+## 1.0.1
+
+First release of Classic-Web: an oldschool web page look for Obsidian, with light and dark modes and built-in iPhone and iPad styling.
