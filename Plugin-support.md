@@ -1,6 +1,6 @@
 Classic-Web styles these community plugins to match. The rules only apply when the plugin is installed, so they cost nothing otherwise.
 
-| Plugin | What changes |
+| Plugin | Styling|
 |---|---|
 | Admonition | Boxes match your callouts, and title icons line up |
 | Better Word Count | Section counts are small sunken boxes, and its settings use etched boxes |
