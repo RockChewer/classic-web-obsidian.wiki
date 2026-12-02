@@ -1,5 +1,3 @@
-# Features
-
 ## Notes
 
 - **Web-page notes:** each note is a white (or grey, in dark mode) page in a sunken frame, with blue underlined links.

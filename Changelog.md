@@ -1,5 +1,3 @@
-# Changelog
-
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
 
 ## 1.0.5 (not released yet)

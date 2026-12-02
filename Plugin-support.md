@@ -1,5 +1,3 @@
-# Plugin support
-
 Classic-Web styles these community plugins to match. The rules only apply when the plugin is installed, so they cost nothing otherwise.
 
 | Plugin | What changes |
