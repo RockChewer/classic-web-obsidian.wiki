@@ -1,5 +1,5 @@
 **The window buttons on my Mac didn't change.**
-Macs use their own coloured window buttons, which themes can't restyle. The pixel window buttons only appear on Windows and Linux.
+Macs use their own coloured window buttons. The pixel window buttons only appear on Windows and Linux.
 
 **Does the theme include a font?**
 No, but you can pick your own fonts in Settings → Appearance.
