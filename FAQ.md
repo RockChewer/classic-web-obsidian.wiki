@@ -17,7 +17,7 @@ Yes. iPhone and iPad styling is built in. Android should work too but hasn't bee
 Linux Mint, Windows 11, iPhone and iPad. macOS should work but hasn't been tested.
 
 **A CSS snippet of mine doesn't override the theme.**
-The theme uses stronger selectors instead of `!important`. Adding `!important` to the line in your snippet will make it win.
+The theme uses stronger selectors to avoid using `!important`. Adding `!important` to the line in your snippet will make it overwrite the theme.
 
 **How do I float a callout or keep an info callout in line?**
 See [Infobox callouts](Features#infobox-callouts).
