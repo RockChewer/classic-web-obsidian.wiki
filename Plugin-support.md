@@ -30,6 +30,6 @@ Classic-Web styles these community plugins to match. The rules only apply when t
 
 ![Dataview table](images/plugin-dataview.png)
 
-## Missing a plugin?
+## Missing a plugin, or something wrong with a current plugin styling:
 
 Open an [issue](https://github.com/RockChewer/classic-web-obsidian/issues) with the plugin's name and a screenshot of what looks out of place.
