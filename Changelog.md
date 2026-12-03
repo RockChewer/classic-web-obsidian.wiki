@@ -2,26 +2,36 @@ Newest first. Each version's files are on the [releases page](https://github.com
 
 ## 1.0.5 (not released yet)
 
-Retro window controls, pixel icons and a teal hover. Requires Obsidian 1.15 or newer.
+Retro window controls, pixel icons, a teal hover and more plugin styling. Requires Obsidian 1.15 or newer.
 
 **Added**
-- Window buttons: minimize, maximize and close are raised silver buttons with pixel symbols that press in when clicked (Windows and Linux)
+- Window buttons: minimize, maximize and close are raised silver buttons with pixel symbols, spaced apart, with a hover look, and they press in when clicked (Windows and Linux)
 - Scrollbars: raised arrow buttons at each end
 - Radio buttons: round pixel radios with a sunken ring
 - Callout icons: pixel signs for Info, Question, Warning and Danger/Error
 - File list: a pixel folder before each folder and a page before each file
-- Settings: each group in the left list is a group box with its name set into the top line, and each item is a raised button (the open one pressed in and navy)
+- Settings: a raised frame around the whole window; each group in the left list is a group box with its name set into the top line, and each item is a raised button (the open one pressed in and navy)
+- Toolbar icons (file list buttons, back/forward, note actions, new tab, sidebar toggles): flat until pointed at, then raised; pressed when clicked or switched on
+- Vault bar (bottom left): an etched strip, with the vault name as a raised button and flat help and settings buttons
 - Progress bars: navy blocks in a sunken track
 - Disabled buttons: greyed text with an engraved edge
-- Plugins: File Explorer Note Count, Better Word Count and Dragger are styled to match
+
+**Added: plugins**
+- Editing Toolbar: a silver toolbar whose buttons pop up when pointed at, with raised dropdown menus
+- Spaced Repetition: review buttons and labels in the theme's title bar colours, with bevels; the card is a white page, and answers and counts are readable
+- Git: readable status letters, and panel buttons that pop up when pointed at
+- File Explorer Note Count: each folder's count in a small sunken box
+- Better Word Count: square sunken section counts, and etched boxes in its settings
+- Dragger: a square grab handle that becomes a raised button when pointed at, and a navy drop line
 
 **Changed**
-- Hovering any raised button tints it teal, matching the file list
+- Hovering any raised button, toggle or settings item tints it teal, matching the file list
 - Light mode hover is teal instead of navy-grey, matching dark mode
 
 **Fixed**
 - Settings: the close button sat on top of the scrollbar
 - Dark mode: text that plugins colour with the accent colour was hard to read with some accent colours
+- Phone: with Dragger installed, note text in editing view ran off the left edge of the screen
 
 ## 1.0.4
 
