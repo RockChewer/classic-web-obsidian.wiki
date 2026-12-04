@@ -54,7 +54,10 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 
 ## Window and controls
 
-- **Window buttons:** minimize, maximize and close are raised silver buttons with pixel symbols, on Windows and Linux. Macs keep their own window buttons.
+- **Window buttons:** minimize, maximize and close are raised silver buttons with pixel symbols, on Windows and Linux. They tint teal under the pointer, press in when clicked, and show the restore symbol when the window is maximized. Macs keep their own window buttons.
+- **Toolbar icons:** the file list buttons, back and forward, note actions, new tab and sidebar toggles are flat until pointed at, then raised.
+- **Status bar:** a full-width silver strip along the bottom of the window, with each item in a sunken box (desktop).
+- **Vault bar:** an etched strip at the bottom left, with the vault name as a raised button.
 - **Buttons:** bevelled, with a teal tint on hover. Default buttons are bold, delete buttons are red, and disabled buttons are greyed out with an engraved edge.
 - **Scrollbars:** navy thumbs on a dotted track, with raised arrow buttons at each end (desktop).
 - **Toggles, radios and sliders:** square sunken toggles (navy when on), round pixel radio buttons, and bevelled slider thumbs.
@@ -65,7 +68,7 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 
 - Dialogs, notices and page previews are small windows with a navy title bar.
 - Tooltips are pale yellow (olive in dark mode).
-- **Settings:** each group in the left list is a group box with its name set into the top line, and each item is a raised button. The open page is pressed in and navy.
+- **Settings:** a raised frame around the whole window. Each group in the left list is a group box with its name set into the top line, and each item is a raised button. The open page is pressed in and navy.
 
 ![Settings window](images/settings.png)
 

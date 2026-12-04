@@ -7,11 +7,14 @@ Classic-Web styles these community plugins to match. The rules only apply when t
 | Calendar | A sunken page with raised buttons, and today in navy (Dataview's calendar matches) |
 | Dataview | Tables match the theme, error messages sit in sunken boxes, and inline fields are square |
 | Dragger | The grab handle is square and becomes a small raised button under the pointer, with a navy drop line |
+| Editing Toolbar | A silver toolbar whose buttons pop up under the pointer, with raised dropdown menus |
 | File Explorer Note Count | Each folder's count sits in a small sunken box |
+| Git | Readable status letters in the changes list, and panel buttons that pop up under the pointer |
 | Hover Editor | Square windows with the navy title bar |
 | Kanban | Lanes are windows with a navy title bar, cards are raised panels, and the date picker and board settings match |
 | Linter | The preview panel has a silver header and sunken boxes |
 | Omnisearch | Navy selection and highlighted matches |
+| Spaced Repetition | Review buttons and labels in the theme's title bar colours, with bevels, on a white card page |
 | Style Settings | Silver section bars and a square, silver color picker |
 | Tasks | The edit window, date pickers, priority buttons and result counts match the theme |
 | Templater | Suggestion lists match |

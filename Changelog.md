@@ -1,11 +1,11 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
 
-## 1.0.5 (not released yet)
+## 1.0.5
 
-Retro window controls, pixel icons, a teal hover and more plugin styling. Requires Obsidian 1.15 or newer.
+Retro window controls, pixel icons, a teal hover and more plugin styling, tested on Windows 11. Requires Obsidian 1.15 or newer.
 
 **Added**
-- Window buttons: minimize, maximize and close are raised silver buttons with pixel symbols, spaced apart, with a hover look, and they press in when clicked (Windows and Linux)
+- Window buttons: minimize, maximize and close are raised silver buttons with pixel symbols, spaced apart. They tint teal under the pointer, press in when clicked, and show the restore symbol when the window is maximized (Windows and Linux)
 - Scrollbars: raised arrow buttons at each end
 - Radio buttons: round pixel radios with a sunken ring
 - Callout icons: pixel signs for Info, Question, Warning and Danger/Error
@@ -27,6 +27,9 @@ Retro window controls, pixel icons, a teal hover and more plugin styling. Requir
 **Changed**
 - Hovering any raised button, toggle or settings item tints it teal, matching the file list
 - Light mode hover is teal instead of navy-grey, matching dark mode
+- The status bar is a full-width strip along the bottom of the window (desktop), so it no longer covers the end of a scrollbar
+- Dark mode: links turn a slightly darker blue under the pointer
+- Properties: the outline around a pointed-at or focused row is square
 
 **Fixed**
 - Settings: the close button sat on top of the scrollbar
