@@ -64,6 +64,8 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 - **Progress bars:** navy blocks in a sunken track.
 - **Focus:** a dotted line inside buttons when you use the keyboard.
 
+![Window buttons, toolbar, file list and status bar in light and dark mode](images/window.png)
+
 ## Windows and popups
 
 - Dialogs, notices and page previews are small windows with a navy title bar.
