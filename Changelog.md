@@ -1,5 +1,20 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
 
+## 1.0.6
+
+Pixel icons for file types and the sidebars, code blocks as windows, photo frames, and Style Settings options, tested on Windows 11. Requires Obsidian 1.15 or newer.
+
+**Added**
+- File list: each file type has its own pixel icon: HTML, PDF, images, audio, video, canvas and bases (notes keep the page)
+- File list: open folders show an open folder
+- Sidebar tabs and ribbon: pixel icons for the file list, search, bookmarks, backlinks, outgoing links, tags, outline, properties, graph, canvas, quick switcher, command palette, templates, daily notes and new base. Plugin icons keep their own
+- Code blocks: a little window with an "untitled" title bar and a File / Edit / Search / Help menu bar, in reading and editing view. The language label sits in the title bar in white
+- Images: a raised photo frame with a small hard shadow; images inside callouts get a thin border
+- Style Settings: turn off the file-type icons, the pixel sidebar and ribbon icons, or the code windows, and choose raised, thin sunken or no image frames. Without the plugin everything stays on
+
+**Changed**
+- The theme file is smaller and tidier: the pixel art is drawn more compactly, and the released file has no comments (the commented source is `src/theme.css` in the repository)
+
 ## 1.0.5
 
 Retro window controls, pixel icons, a teal hover and more plugin styling, tested on Windows 11. Requires Obsidian 1.15 or newer.

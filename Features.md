@@ -3,7 +3,9 @@
 - **Web-page notes:** each note is a white (or grey, in dark mode) page in a sunken frame, with blue underlined links.
 - **Headings:** every `# H1` is a navy title bar. `## H2` sits over an etched rule, and headings 2 to 6 are navy (teal in dark mode).
 - **Tables:** a raised outer border with sunken cells, spaced like `border=1 cellpadding=4`. Wide tables scroll sideways on phones.
-- **Code and keys:** sunken code blocks, and bevelled `<kbd>` keys.
+- **Code windows:** code blocks are little windows with an "untitled" title bar and a File / Edit / Search / Help menu bar. In editing view the language label sits in the title bar.
+- **Photo frames:** images sit in a raised frame with a small hard shadow. Images inside callouts get a thin border instead.
+- **Keys:** bevelled `<kbd>` keys.
 - **Editing view:** tags, highlights, code blocks, H2 rules and callout title bars match reading view.
 
 ## Callouts
@@ -74,9 +76,11 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 
 ![Settings window](images/settings.png)
 
-## File list
+## File list and sidebars
 
-A pixel folder before each folder and a page before each file, with a navy bar on the open note.
+- A pixel folder before each folder (an open folder when it's expanded) and a navy bar on the open note.
+- Each file type has its own pixel icon: notes, HTML, PDF, images, audio, video, canvas and bases.
+- The sidebar tabs and the ribbon use pixel icons too: file list, search, bookmarks, backlinks, outgoing links, tags, outline, properties, graph, canvas, quick switcher, command palette, templates, daily notes and new base. Plugin icons keep their own.
 
 ## Bases
 
@@ -96,3 +100,16 @@ Canvas cards look like little windows, and the canvas controls and new tab butto
 Built in, with no snippet needed. On iPhone and iPad the theme squares Obsidian's rounded controls, makes the top bar one sunken panel, scrolls wide tables sideways, and folds Properties until tapped. Desktop is unaffected by these rules.
 
 ![Classic-Web on a phone](images/screenshot-mobile.png)
+
+## Style Settings options
+
+With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, open Settings → Style Settings → Classic-Web:
+
+| Option | What it does |
+|---|---|
+| Turn off file-type icons | every file shows the plain page, and open folders keep the closed folder |
+| Turn off pixel sidebar and ribbon icons | the sidebar tabs and ribbon use Obsidian's own line icons |
+| Turn off the code-block window | code blocks are plain sunken boxes without the title and menu bars |
+| Image frames | raised photo frame (default), thin sunken frame, or no frame |
+
+Without the plugin, everything stays on.

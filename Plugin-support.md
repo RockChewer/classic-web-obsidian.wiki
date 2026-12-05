@@ -15,7 +15,7 @@ Classic-Web styles these community plugins to match. The rules only apply when t
 | Linter | The preview panel has a silver header and sunken boxes |
 | Omnisearch | Navy selection and highlighted matches |
 | Spaced Repetition | Review buttons and labels in the theme's title bar colours, with bevels, on a white card page |
-| Style Settings | Silver section bars and a square, silver color picker |
+| Style Settings | Silver section bars and a square, silver color picker. Classic-Web has its own options there: see [Style Settings options](Features#style-settings-options) |
 | Tasks | The edit window, date pickers, priority buttons and result counts match the theme |
 | Templater | Suggestion lists match |
 
