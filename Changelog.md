@@ -1,5 +1,20 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
 
+## 1.0.7
+
+A pixel light bulb for tips, three more Style Settings switches, and fixes for floating info callouts, tested on Windows 11. Requires Obsidian 1.15 or newer.
+
+**Added**
+- Callouts: tips (`[!tip]`, `[!hint]`, `[!important]`) show a pixel light bulb instead of the flame
+- Callouts: `[!to-do]` and `[!to do]` look like `[!todo]`
+- Style Settings: turn off the pixel callout icons, turn off the full-width status bar (it goes back to the small box in the corner), or stop `[!info]` callouts floating so they stay in line with the text
+
+**Fixed**
+- `[!info|left]` now floats left as described; it used to float right
+- In windows narrower than 760px, `[!info]` and `[!info|right]` no longer float, matching every other callout
+- A callout that doesn't float now starts below a floating one at full width, instead of squeezing in beside it
+- With "Stop info callouts floating" on, `[!info|left]` and `[!info|right]` keep their centred title
+
 ## 1.0.6
 
 Pixel icons for file types and the sidebars, code blocks as windows, photo frames, and Style Settings options, tested on Windows 11. Requires Obsidian 1.15 or newer.

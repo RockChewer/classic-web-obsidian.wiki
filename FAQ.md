@@ -20,7 +20,7 @@ Linux Mint, Windows 11, iPhone and iPad. macOS should work but hasn't been teste
 The theme uses stronger selectors to avoid using `!important`. Adding `!important` to the line in your snippet will make it overwrite the theme.
 
 **How do I float a callout or keep an info callout in line?**
-See [Infobox callouts](Features#infobox-callouts).
+See [Infobox callouts](Features#infobox-callouts). To keep every `[!info]` in line, turn on "Stop info callouts floating" in [Style Settings](Features#style-settings-options).
 
 ## Reporting a problem
 

@@ -14,12 +14,12 @@ Callouts are small windows with a title bar coloured by type:
 
 | Colour | Types |
 |---|---|
-| Navy | note, info, todo, abstract, example, quote and any other type |
+| Navy | note, info, todo (also to-do), abstract, example, quote and any other type |
 | Green | tip, hint, important, success, check, done |
 | Teal | question, help, faq |
 | Maroon | warning, caution, attention, danger, error, bug, failure, fail, missing |
 
-Some types get a pixel icon on the title bar: **info** (blue "i"), **question / help / faq** (blue "?"), **warning / caution / attention** (yellow triangle) and **danger / error** (red ✕).
+Some types get a pixel icon on the title bar: **info** (blue "i"), **question / help / faq** (blue "?"), **warning / caution / attention** (yellow triangle), **danger / error** (red ✕) and **tip / hint / important** (yellow light bulb).
 
 ![Callouts with pixel icons](images/callout-icons.png)
 
@@ -35,7 +35,8 @@ Some types get a pixel icon on the title bar: **info** (blue "i"), **question / 
 - `> [!info|normal]` keeps one in line instead
 - `> [!info|left]` floats it to the left
 - any callout can float with `|right` or `|left`, for example `> [!tip|right]`
-- floating callouts sit full width in editing view, on phones, and in narrow panes
+- a callout that doesn't float starts below any floating one, at full width
+- floating callouts sit full width in editing view, on phones, and in windows narrower than 760px
 
 ## Checkboxes
 
@@ -58,7 +59,7 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 
 - **Window buttons:** minimize, maximize and close are raised silver buttons with pixel symbols, on Windows and Linux. They tint teal under the pointer, press in when clicked, and show the restore symbol when the window is maximized. Macs keep their own window buttons.
 - **Toolbar icons:** the file list buttons, back and forward, note actions, new tab and sidebar toggles are flat until pointed at, then raised.
-- **Status bar:** a full-width silver strip along the bottom of the window, with each item in a sunken box (desktop).
+- **Status bar:** a full-width silver strip along the bottom of the window, with each item in a sunken box (desktop). Style Settings can put it back in Obsidian's corner box.
 - **Vault bar:** an etched strip at the bottom left, with the vault name as a raised button.
 - **Buttons:** bevelled, with a teal tint on hover. Default buttons are bold, delete buttons are red, and disabled buttons are greyed out with an engraved edge.
 - **Scrollbars:** navy thumbs on a dotted track, with raised arrow buttons at each end (desktop).
@@ -110,6 +111,9 @@ With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) p
 | Turn off file-type icons | every file shows the plain page, and open folders keep the closed folder |
 | Turn off pixel sidebar and ribbon icons | the sidebar tabs and ribbon use Obsidian's own line icons |
 | Turn off the code-block window | code blocks are plain sunken boxes without the title and menu bars |
+| Turn off pixel callout icons | callouts use Obsidian's own line icons |
+| Turn off the full-width status bar | the status bar goes back to Obsidian's small box in the bottom-right corner |
+| Stop info callouts floating | `[!info]` stays in line with the text, as if written `[!info\|normal]`; `\|right` and `\|left` still float any callout |
 | Image frames | raised photo frame (default), thin sunken frame, or no frame |
 
 Without the plugin, everything stays on.
