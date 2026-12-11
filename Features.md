@@ -65,6 +65,8 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 - **Scrollbars:** navy thumbs on a dotted track, with raised arrow buttons at each end (desktop).
 - **Toggles, radios and sliders:** square sunken toggles (navy when on), round pixel radio buttons, and bevelled slider thumbs.
 - **Progress bars:** navy blocks in a sunken track.
+- **Clear buttons:** the clear button in search fields, the command palette and the quick switcher is a small square raised button with a pixel cross.
+- **Colour pickers:** the accent colour and other colour pickers are square sunken colour wells.
 - **Focus:** a dotted line inside buttons when you use the keyboard.
 
 ![Window buttons, toolbar, file list and status bar in light and dark mode](images/window.png)
@@ -74,8 +76,15 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 - Dialogs, notices and page previews are small windows with a navy title bar.
 - Tooltips are pale yellow (olive in dark mode).
 - **Settings:** a raised frame around the whole window. Each group in the left list is a group box with its name set into the top line, and each item is a raised button. The open page is pressed in and navy.
+- **Settings pages:** the Hotkeys filters are square bevelled buttons (the chosen one is pressed in), hotkeys are drawn as raised keys, and small icon buttons such as reset, add and ⋮ raise on hover and press in when clicked.
+- **Command palette:** hotkeys are raised keys, matching Settings.
 
 ![Settings window](images/settings.png)
+
+## Search
+
+- **Find and replace in a note (Ctrl+F, Ctrl+H):** a raised silver toolbar under the note's toolbar, with bevelled Previous, Next, Find all, Replace, Replace all and Close buttons that tint teal on hover and press in when clicked.
+- **Search pane:** the Search settings button stays pressed in while the options are open, Match case (Aa) is pressed in when on, the options sit in an etched group box, and the result count is a raised button.
 
 ## File list and sidebars
 
@@ -91,6 +100,10 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 - Rows get a light tint on hover, and toolbar buttons press in while their menu is open.
 
 ![Bases table and cards](images/bases.png)
+
+## Graph view
+
+Navy dots on light and teal on dark, with darker grey link lines. Links to notes that don't exist yet are grey, tags green and attachments olive.
 
 ## Canvas and new tab
 
