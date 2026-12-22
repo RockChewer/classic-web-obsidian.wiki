@@ -84,7 +84,7 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 ## Search
 
 - **Find and replace in a note (Ctrl+F, Ctrl+H):** a raised silver toolbar under the note's toolbar, with bevelled Previous, Next, Find all, Replace, Replace all and Close buttons that tint teal on hover and press in when clicked.
-- **Search pane:** the Search settings button stays pressed in while the options are open, Match case (Aa) is pressed in when on, the options sit in an etched group box, and the result count is a raised button.
+- **Search pane:** the Search settings button stays pressed in while the options are open, Match case (Aa) is pressed in when on, the options sit in an etched group box, and the result count raises when you point at it.
 
 ## File list and sidebars
 
@@ -103,7 +103,7 @@ Square boxes with a pixel tick, plus pixel icons for these task states:
 
 ## Graph view
 
-Navy dots on light and teal on dark, with darker grey link lines. Links to notes that don't exist yet are grey, tags green and attachments olive.
+Navy dots on light and teal on dark, with grey link lines. Links to notes that don't exist yet are grey, tags green and attachments olive.
 
 ## Canvas and new tab
 

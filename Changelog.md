@@ -1,16 +1,30 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/classic-web-obsidian/releases).
 
+## 1.0.9
+
+Fixes for in-note search, Bases tables, list properties and the new 1.0.8 controls. Requires Obsidian 1.15 or newer.
+
+**Fixed**
+- In-note search, light mode: the current match inside an `# H1` title bar is readable again in editing view, and its outline shows on both the page and the title bar
+- In-note search on iPhone and iPad: the buttons are back to full touch size and line up with the text field
+- In-note search on desktop: the close button lines up with the other buttons
+- Bases: table rows keep their stripe colour while you scroll
+- Properties: aliases and other list properties have space around their text
+- Colour pickers: the sunken edge shows on all four sides
+- Search pane on phones: the search options box has square corners
+- Settings, light mode: lists under a filter box, such as Hotkeys, have their top line back
+
 ## 1.0.8
 
 Bevelled search bars and buttons, a classic Settings window, and a navy and teal graph, tested on Windows 11. Requires Obsidian 1.15 or newer.
 
 **Added**
 - In-note search and replace (Ctrl+F, Ctrl+H): a raised silver toolbar with bevelled Previous, Next, Find all, Replace, Replace all and Close buttons
-- Search pane: the Search settings button and Match case are bevelled buttons that stay pressed in while on, the search options sit in an etched group box, and the result count is a raised button
+- Search pane: the Search settings button and Match case are bevelled buttons that stay pressed in while on, the search options sit in an etched group box, and the result count raises on hover
 - Settings: the Hotkeys filters (All, Assigned, Assigned by me, Unassigned) are square bevelled buttons, hotkeys are drawn as raised keycaps, and the small icon buttons (reset, add, menu, folder) are raised on hover and pressed in when clicked
 - Command palette: hotkeys are raised keycaps, matching Settings
 - Clear and close buttons in search fields, the command palette and the quick switcher are small square buttons with a pixel cross instead of a round one
-- Graph view: navy dots on light and teal on dark, darker link lines, tags in green and attachments in olive
+- Graph view: navy dots on light and teal on dark, grey link lines, tags in green and attachments in olive
 - Colour pickers, such as the accent colour in Appearance, are square sunken colour wells instead of round dots
 
 ## 1.0.7
